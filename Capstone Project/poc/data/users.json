@@ -1,0 +1,6 @@
+{
+  "u_emp":   {"name": "Layla (Employee)",          "role": "employee",         "region": "riyadh", "department": "finance"},
+  "u_cs":    {"name": "Fahad (Customer Service)",  "role": "customer_service", "region": "riyadh", "department": "support"},
+  "u_hr":    {"name": "Noura (HR)",                "role": "hr",               "region": "riyadh", "department": "hr"},
+  "u_admin": {"name": "Khalid (Ops Admin)",        "role": "ops_admin",        "region": "all",    "department": "operations"}
+}

@@ -1,0 +1,11 @@
+{
+  "customers": {
+    "C-100": {"name": "Sara Al-Harbi", "region": "riyadh", "tier": "gold", "phone": "0559876543", "email": "sara@example.com", "national_id": "1087654321", "open_orders": ["1001"]},
+    "C-200": {"name": "Omar Nasser", "region": "jeddah", "tier": "silver", "phone": "0561112233", "email": "omar@example.com", "national_id": "1012345678", "open_orders": ["2001"]}
+  },
+  "orders": {
+    "1001": {"customer_id": "C-100", "region": "riyadh", "status": "out for delivery", "eta": "2026-12-28", "items": 3, "total_sar": 1240},
+    "1002": {"customer_id": "C-100", "region": "riyadh", "status": "delivered", "eta": "2026-12-10", "items": 1, "total_sar": 310},
+    "2001": {"customer_id": "C-200", "region": "jeddah", "status": "processing", "eta": "2026-12-30", "items": 2, "total_sar": 870}
+  }
+}
